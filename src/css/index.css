@@ -1,0 +1,9 @@
+body{
+    background-color: blue;
+}
+.home{
+   color: darkorange;
+   background-color: aqua;
+   width: 100%;
+   height: 200px;
+}
